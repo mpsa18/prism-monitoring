@@ -44,6 +44,6 @@ first start.
 ## Checksums
 
 ```text
-205975548f6c01dbcc2779daafe842dc1e2f91f5017c5f159ad204fbb5f57f87 *prism-monitoring-linux-x86_64.tar.gz
-b44208f75a057d0c550ddac0a64cebd84219d2cabe0910ba1276525df78b2516 *prism-monitoring-windows-x86_64.tar.gz
+d72918cdcc48aa831a57998eaf8b9701a92aee11a7a93e42ec288ed18bd9d491 *prism-monitoring-linux-x86_64.tar.gz
+cb6883950b6070f4dcd9320af455a7c989e9fa399d0f87d108dabf19cb720e80 *prism-monitoring-windows-x86_64.tar.gz
 ```
