@@ -4,7 +4,7 @@ A cross-platform companion utility for SCADA: tag trends, tag relationship
 charts and an alarm journal in one native application. One binary, no browser,
 no server-side install and no lock-in to a particular SCADA.
 
-**[Download the latest release](https://github.com/mpsa18/prism-monitoring-releases/releases/latest)**
+**[Download the latest release](https://github.com/mpsa18/prism-monitoring/releases/latest)**
 
 ![Prism Monitoring presets dashboard](docs/screenshot-en.png)
 
@@ -40,7 +40,7 @@ acknowledges alarms or changes the Prism configuration.
 | Windows 10/11 x64 | `prism-monitoring-windows-x86_64.tar.gz` |
 | Linux x64 (X11/Wayland) | `prism-monitoring-linux-x86_64.tar.gz` |
 
-The archives are attached to the [Releases](https://github.com/mpsa18/prism-monitoring-releases/releases)
+The archives are attached to the [Releases](https://github.com/mpsa18/prism-monitoring/releases)
 page. Each archive contains the executable, a `monitoring.toml` template,
 `README.md`, `LICENSE`, the documentation and configuration examples. A macOS
 build is planned.
