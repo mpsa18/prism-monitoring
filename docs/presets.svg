@@ -1,0 +1,236 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="860" viewBox="0 0 1360 860" role="img" aria-label="Макет панели пресетов Prism Monitoring">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#17191d"/>
+      <stop offset="1" stop-color="#14161a"/>
+    </linearGradient>
+    <linearGradient id="areaBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#81a1c1" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#81a1c1" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clipTrend">
+      <rect x="348" y="236" width="454" height="196" rx="8"/>
+    </clipPath>
+    <clipPath id="clipTemp">
+      <rect x="348" y="548" width="454" height="176" rx="8"/>
+    </clipPath>
+    <clipPath id="clipNorm">
+      <rect x="858" y="548" width="454" height="176" rx="8"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1360" height="860" fill="url(#bg)"/>
+
+  <!-- top bar -->
+  <rect x="0" y="0" width="1360" height="64" fill="#1c1f24"/>
+  <line x1="0" y1="63.5" x2="1360" y2="63.5" stroke="#3a3f47"/>
+
+  <text x="20" y="40" fill="#d9dee7" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600">Prism Monitoring</text>
+
+  <text x="388" y="37" fill="#99a2b0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Тренды</text>
+  <text x="466" y="37" fill="#99a2b0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Связи</text>
+  <text x="542" y="37" fill="#99a2b0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Алармы</text>
+  <rect x="590" y="16" width="96" height="32" rx="8" fill="#81a1c1"/>
+  <text x="638" y="37" fill="#17191d" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Пресеты</text>
+
+  <g fill="#99a2b0" font-family="Segoe UI, Arial, sans-serif" font-size="11">
+    <text x="1008" y="37">Пауза</text>
+    <text x="1060" y="37">Тема</text>
+    <text x="1108" y="37">Конфиг</text>
+    <text x="1166" y="37">О программе</text>
+  </g>
+  <rect x="1238" y="18" width="108" height="28" rx="14" fill="#263126" stroke="#4a6049"/>
+  <circle cx="1254" cy="32" r="3.2" fill="#a3be8c"/>
+  <text x="1264" y="36" fill="#d9dee7" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">PRISM · ONLINE</text>
+
+  <!-- left tag panel -->
+  <rect x="0" y="64" width="300" height="768" fill="#1c1f24"/>
+  <line x1="299.5" y1="64" x2="299.5" y2="832" stroke="#3a3f47"/>
+  <text x="16" y="88" fill="#99a2b0" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="0.6">ТЕГИ</text>
+  <text x="284" y="88" fill="#6c7582" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10">148</text>
+  <rect x="14" y="102" width="272" height="32" rx="7" fill="#2c3037" stroke="#3a3f47"/>
+  <text x="24" y="122" fill="#6c7582" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Поиск по названию или тегу</text>
+  <g fill="#99a2b0" font-family="Segoe UI, Arial, sans-serif" font-size="10">
+    <text x="16" y="154">Выбрать видимые</text>
+    <text x="108" y="154">Сбросить</text>
+  </g>
+  <line x1="14" y1="168" x2="286" y2="168" stroke="#3a3f47"/>
+
+  <polygon points="18,186 28,186 23,192" fill="#99a2b0"/>
+  <text x="34" y="193" fill="#99a2b0" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">Гидравлика</text>
+  <rect x="8" y="202" width="284" height="42" rx="7" fill="#2a3542"/>
+  <rect x="14" y="214" width="3" height="18" rx="1.5" fill="#81a1c1"/>
+  <circle cx="29" cy="223" r="6.5" fill="#81a1c1"/>
+  <polyline points="26,223 28,225 32,219.5" fill="none" stroke="#17191d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="42" y="219" fill="#d9dee7" font-family="Segoe UI, Arial, sans-serif" font-size="12">Расход до фильтра</text>
+  <text x="284" y="220" fill="#d9dee7" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">24.18</text>
+  <text x="42" y="234" fill="#99a2b0" font-family="Consolas, monospace" font-size="9">flow_meters.oil_before</text>
+  <text x="284" y="234" fill="#6c7582" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="9">л/мин</text>
+
+  <circle cx="29" cy="267" r="6.5" fill="none" stroke="#99a2b0" stroke-width="1.2"/>
+  <text x="42" y="263" fill="#d9dee7" font-family="Segoe UI, Arial, sans-serif" font-size="12">Расход после фильтра</text>
+  <text x="284" y="264" fill="#d9dee7" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">22.64</text>
+  <text x="42" y="278" fill="#99a2b0" font-family="Consolas, monospace" font-size="9">flow_meters.oil_after</text>
+
+  <polygon points="18,310 28,310 23,316" fill="#99a2b0"/>
+  <text x="34" y="317" fill="#99a2b0" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">Давление и температура</text>
+  <circle cx="29" cy="339" r="6.5" fill="none" stroke="#99a2b0" stroke-width="1.2"/>
+  <text x="42" y="335" fill="#d9dee7" font-family="Segoe UI, Arial, sans-serif" font-size="12">Перепад давления</text>
+  <text x="284" y="336" fill="#d9dee7" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">612</text>
+  <circle cx="29" cy="377" r="6.5" fill="none" stroke="#99a2b0" stroke-width="1.2"/>
+  <text x="42" y="373" fill="#d9dee7" font-family="Segoe UI, Arial, sans-serif" font-size="12">Температура в баке</text>
+  <text x="284" y="374" fill="#d9dee7" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">63.4</text>
+  <circle cx="29" cy="415" r="6.5" fill="none" stroke="#99a2b0" stroke-width="1.2"/>
+  <text x="42" y="411" fill="#d9dee7" font-family="Segoe UI, Arial, sans-serif" font-size="12">Скорость насоса</text>
+  <text x="284" y="412" fill="#d9dee7" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">58</text>
+
+  <line x1="14" y1="436" x2="286" y2="436" stroke="#3a3f47"/>
+  <text x="16" y="456" fill="#6c7582" font-family="Segoe UI, Arial, sans-serif" font-size="9.5">3 выбрано</text>
+  <text x="284" y="456" fill="#6c7582" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="9.5">160 008 точек</text>
+
+  <!-- main header -->
+  <text x="326" y="104" fill="#d9dee7" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600">Пресеты</text>
+  <text x="326" y="123" fill="#99a2b0" font-family="Segoe UI, Arial, sans-serif" font-size="11">Настраиваемые панели: число графиков, теги, цвета линий и интервалы</text>
+  <rect x="1218" y="88" width="106" height="26" rx="13" fill="#332d1f" stroke="#6e5f3b"/>
+  <circle cx="1234" cy="101" r="3" fill="#ddbe7c"/>
+  <text x="1243" y="105" fill="#d9dee7" font-family="Segoe UI, Arial, sans-serif" font-size="10">ДЕМО-ДАННЫЕ</text>
+
+  <!-- preset toolbar -->
+  <text x="326" y="157" fill="#99a2b0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Пресет</text>
+  <rect x="370" y="140" width="188" height="28" rx="7" fill="#24282e" stroke="#3a3f47"/>
+  <text x="382" y="158" fill="#d9dee7" font-family="Segoe UI, Arial, sans-serif" font-size="11">Оператор</text>
+  <polygon points="538,152 546,152 542,157" fill="#99a2b0"/>
+  <g fill="#99a2b0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">
+    <text x="578" y="158">Редактор</text>
+    <text x="644" y="158">Новый</text>
+    <text x="700" y="158">Дублировать</text>
+    <text x="790" y="158">Удалить</text>
+  </g>
+  <text x="1324" y="158" fill="#6c7582" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10">2 графика · 2 колонки</text>
+
+  <!-- chart card 1: trend -->
+  <rect x="326" y="184" width="498" height="304" rx="12" fill="#24282e" stroke="#3a3f47"/>
+  <text x="342" y="207" fill="#d9dee7" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">Давление и расход</text>
+  <text x="342" y="222" fill="#99a2b0" font-family="Segoe UI, Arial, sans-serif" font-size="9.5">1 ч · 3 тегов</text>
+  <text x="806" y="210" fill="#6c7582" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="14">...</text>
+
+  <g stroke="#2a2e35" stroke-width="1">
+    <line x1="352" y1="272" x2="808" y2="272"/>
+    <line x1="352" y1="312" x2="808" y2="312"/>
+    <line x1="352" y1="352" x2="808" y2="352"/>
+    <line x1="352" y1="392" x2="808" y2="392"/>
+    <line x1="430" y1="242" x2="430" y2="424"/>
+    <line x1="540" y1="242" x2="540" y2="424"/>
+    <line x1="650" y1="242" x2="650" y2="424"/>
+    <line x1="760" y1="242" x2="760" y2="424"/>
+  </g>
+  <g clip-path="url(#clipTrend)">
+    <path d="M352 392 C380 380 410 340 440 344 C470 348 500 392 530 388 C560 384 590 330 620 320 C650 310 680 348 710 344 C740 340 770 292 808 286 L808 432 L352 432 Z" fill="url(#areaBlue)"/>
+    <path d="M352 392 C380 380 410 340 440 344 C470 348 500 392 530 388 C560 384 590 330 620 320 C650 310 680 348 710 344 C740 340 770 292 808 286" fill="none" stroke="#81a1c1" stroke-width="2"/>
+    <path d="M352 372 C386 366 420 388 454 394 C488 400 522 360 556 354 C590 348 624 394 658 396 C692 398 726 350 760 344 C786 340 800 352 808 356" fill="none" stroke="#a3be8c" stroke-width="1.9"/>
+    <path d="M352 404 C392 398 432 412 472 416 C512 420 552 392 592 388 C632 384 672 414 712 416 C752 418 786 394 808 398" fill="none" stroke="#ddbe7c" stroke-width="1.9"/>
+  </g>
+  <g fill="#6c7582" font-family="Segoe UI, Arial, sans-serif" font-size="8.5">
+    <text x="352" y="437">18:00</text>
+    <text x="540" y="437">18:20</text>
+    <text x="650" y="437">18:30</text>
+    <text x="760" y="437">18:40</text>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#99a2b0">
+    <circle cx="348" cy="462" r="3" fill="#81a1c1"/><text x="356" y="465">Расход до фильтра 24.18</text>
+    <circle cx="500" cy="462" r="3" fill="#a3be8c"/><text x="508" y="465">Расход после 22.64</text>
+    <circle cx="660" cy="462" r="3" fill="#ddbe7c"/><text x="668" y="465">Перепад 612</text>
+  </g>
+
+  <!-- chart card 2: xy -->
+  <rect x="838" y="184" width="498" height="304" rx="12" fill="#24282e" stroke="#3a3f47"/>
+  <text x="854" y="207" fill="#d9dee7" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">Расход до / после фильтра</text>
+  <text x="854" y="222" fill="#99a2b0" font-family="Segoe UI, Arial, sans-serif" font-size="9.5">1 ч · X–Y</text>
+  <text x="1318" y="210" fill="#6c7582" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="14">...</text>
+  <g stroke="#2a2e35" stroke-width="1">
+    <line x1="916" y1="300" x2="1318" y2="300"/>
+    <line x1="916" y1="348" x2="1318" y2="348"/>
+    <line x1="916" y1="396" x2="1318" y2="396"/>
+    <line x1="986" y1="248" x2="986" y2="430"/>
+    <line x1="1086" y1="248" x2="1086" y2="430"/>
+    <line x1="1186" y1="248" x2="1186" y2="430"/>
+    <line x1="1286" y1="248" x2="1286" y2="430"/>
+  </g>
+  <g fill="#88c0d0">
+    <circle cx="968" cy="402" r="2.1"/><circle cx="988" cy="390" r="2.1"/><circle cx="1007" cy="374" r="2.1"/>
+    <circle cx="1028" cy="384" r="2.1"/><circle cx="1046" cy="356" r="2.1"/><circle cx="1068" cy="362" r="2.1"/>
+    <circle cx="1087" cy="340" r="2.1"/><circle cx="1108" cy="352" r="2.1"/><circle cx="1128" cy="322" r="2.1"/>
+    <circle cx="1148" cy="332" r="2.1"/><circle cx="1167" cy="306" r="2.1"/><circle cx="1188" cy="316" r="2.1"/>
+    <circle cx="1208" cy="292" r="2.1"/><circle cx="1228" cy="302" r="2.1"/><circle cx="1248" cy="278" r="2.1"/>
+    <circle cx="1268" cy="288" r="2.1"/><circle cx="1288" cy="270" r="2.1"/><circle cx="1304" cy="284" r="2.1"/>
+  </g>
+  <line x1="958" y1="410" x2="1308" y2="268" stroke="#ddbe7c" stroke-width="1.5"/>
+  <text x="854" y="456" fill="#a3be8c" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">r = 0.921</text>
+  <text x="918" y="456" fill="#99a2b0" font-family="Segoe UI, Arial, sans-serif" font-size="9.5">очень сильная · прямая · точек 148</text>
+  <text x="854" y="473" fill="#6c7582" font-family="Segoe UI, Arial, sans-serif" font-size="9">Данные усреднены по временным корзинам интервала</text>
+
+  <!-- chart card 3: temperature -->
+  <rect x="326" y="504" width="498" height="292" rx="12" fill="#24282e" stroke="#3a3f47"/>
+  <text x="342" y="527" fill="#d9dee7" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">Температура в баке</text>
+  <text x="342" y="542" fill="#99a2b0" font-family="Segoe UI, Arial, sans-serif" font-size="9.5">6 ч · 1 тег</text>
+  <text x="806" y="530" fill="#6c7582" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="14">...</text>
+  <g stroke="#2a2e35" stroke-width="1">
+    <line x1="352" y1="600" x2="808" y2="600"/>
+    <line x1="352" y1="650" x2="808" y2="650"/>
+    <line x1="352" y1="700" x2="808" y2="700"/>
+    <line x1="430" y1="568" x2="430" y2="724"/>
+    <line x1="540" y1="568" x2="540" y2="724"/>
+    <line x1="650" y1="568" x2="650" y2="724"/>
+    <line x1="760" y1="568" x2="760" y2="724"/>
+  </g>
+  <g clip-path="url(#clipTemp)">
+    <path d="M352 660 C390 650 428 620 466 626 C504 632 542 676 580 672 C618 668 656 620 694 614 C732 608 770 646 808 640" fill="none" stroke="#d07a84" stroke-width="2"/>
+    <path d="M352 660 C390 650 428 620 466 626 C504 632 542 676 580 672 C618 668 656 620 694 614 C732 608 770 646 808 640 L808 736 L352 736 Z" fill="#d07a84" fill-opacity="0.07"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#99a2b0">
+    <circle cx="348" cy="756" r="3" fill="#d07a84"/><text x="356" y="759">Температура 63.4 °C</text>
+    <text x="806" y="759" text-anchor="end" fill="#6c7582" font-size="9">последнее значение</text>
+  </g>
+
+  <!-- chart card 4: normalized -->
+  <rect x="838" y="504" width="498" height="292" rx="12" fill="#24282e" stroke="#3a3f47"/>
+  <text x="854" y="527" fill="#d9dee7" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">Температура и насос</text>
+  <text x="854" y="542" fill="#99a2b0" font-family="Segoe UI, Arial, sans-serif" font-size="9.5">6 ч · нормализовано · 2 тега</text>
+  <text x="1318" y="530" fill="#6c7582" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="14">...</text>
+  <g stroke="#2a2e35" stroke-width="1">
+    <line x1="864" y1="600" x2="1318" y2="600"/>
+    <line x1="864" y1="650" x2="1318" y2="650"/>
+    <line x1="864" y1="700" x2="1318" y2="700"/>
+    <line x1="940" y1="568" x2="940" y2="724"/>
+    <line x1="1050" y1="568" x2="1050" y2="724"/>
+    <line x1="1160" y1="568" x2="1160" y2="724"/>
+    <line x1="1270" y1="568" x2="1270" y2="724"/>
+  </g>
+  <g clip-path="url(#clipNorm)">
+    <path d="M864 684 C900 672 936 630 972 636 C1008 642 1044 692 1080 688 C1116 684 1152 630 1188 624 C1224 618 1260 660 1318 652" fill="none" stroke="#d07a84" stroke-width="1.9"/>
+    <path d="M864 640 C900 646 936 618 972 622 C1008 626 1044 666 1080 670 C1116 674 1152 640 1188 634 C1224 628 1260 654 1318 648" fill="none" stroke="#b48ead" stroke-width="1.9"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#99a2b0">
+    <circle cx="860" cy="756" r="3" fill="#d07a84"/><text x="868" y="759">Температура</text>
+    <circle cx="960" cy="756" r="3" fill="#b48ead"/><text x="968" y="759">Скорость насоса</text>
+    <text x="1318" y="759" text-anchor="end" fill="#6c7582" font-size="9">0…1</text>
+  </g>
+
+  <!-- bottom status bar -->
+  <rect x="0" y="832" width="1360" height="28" fill="#1c1f24"/>
+  <line x1="0" y1="832" x2="1360" y2="832" stroke="#3a3f47"/>
+  <g fill="#6c7582" font-family="Segoe UI, Arial, sans-serif" font-size="9.5">
+    <text x="14" y="850">PRISM · 127.0.0.1:7200</text>
+    <text x="178" y="850">|</text>
+    <text x="190" y="850">запись включена · 1000 мс</text>
+    <text x="366" y="850">|</text>
+    <text x="378" y="850">связь есть</text>
+    <text x="462" y="850">|</text>
+    <text x="474" y="850">алармов: 1</text>
+  </g>
+  <g fill="#6c7582" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" text-anchor="end">
+    <text x="1346" y="850">12.4 МБ · 160 008 точек · 488 алармов</text>
+    <text x="1120" y="850">148 тегов</text>
+    <text x="1030" y="850">обновлено 18:31:05</text>
+  </g>
+</svg>
