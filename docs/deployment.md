@@ -6,14 +6,16 @@ with Prism and packaging it for a customer. Everyday use is described in the
 
 ## Requirements
 
-- Windows 10/11 x64, Linux x64 (X11 or Wayland) or macOS;
+- Windows 10/11 x64, Linux x64 or aarch64 (glibc 2.35+, X11 or Wayland)
+  or macOS;
 - a GPU/OpenGL driver capable of hardware-accelerated egui rendering;
 - a writable `data/` directory next to the configuration;
 - for Prism integration: the Control API enabled in the Prism instance and
   read access to its alarm journal (`data/alarms.csv`).
 
 The application is a single native binary. No runtime, browser or server-side
-installation is required.
+installation is required. On Linux the X11/Wayland and OpenGL libraries are
+loaded at runtime; a desktop installation normally provides them.
 
 ## Instance layout
 

@@ -7,11 +7,12 @@ First public release.
 | Platform | File |
 |---|---|
 | Windows 10/11 x64 | `prism-monitoring-windows-x86_64.tar.gz` |
-| Linux x64 (X11/Wayland) | `prism-monitoring-linux-x86_64.tar.gz` |
+| Linux x64 (X11/Wayland, glibc 2.35+) | `prism-monitoring-linux-x86_64.tar.gz` |
+| Linux arm64 (X11/Wayland, glibc 2.35+) | `prism-monitoring-linux-aarch64.tar.gz` |
 
 Each archive contains the executable, a `monitoring.toml` template, `LICENSE`,
-`README.md`, the documentation and configuration examples. A macOS build is
-planned.
+`README.md`, the documentation and configuration examples. Linux binaries are
+built on Ubuntu 22.04 and require glibc 2.35+. A macOS build is planned.
 
 ## Highlights
 
@@ -44,6 +45,7 @@ first start.
 ## Checksums
 
 ```text
-2e011137157ee688246857aea396ff7c6ac69f563c85a8faa81c2a9ea1ce88a0 *prism-monitoring-linux-x86_64.tar.gz
-224fc98adcbddf1f7d6e2f234ba2d9ba117a660b8028bfee37d2af99025d0d53 *prism-monitoring-windows-x86_64.tar.gz
+3af59eafa56eedadaeecf864adc6b4f2353d8a53e0360f7d2eca537b3f281828 *prism-monitoring-windows-x86_64.tar.gz
+fb207b92e71f332fd32746f9476c83609c5e60a94a1934db17225845531f186f *prism-monitoring-linux-x86_64.tar.gz
+41ab8e43a3fcc92b7bbbe48b3577a8f883164d476c344540a1ab6b9c6bba2e63 *prism-monitoring-linux-aarch64.tar.gz
 ```

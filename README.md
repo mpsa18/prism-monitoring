@@ -38,7 +38,8 @@ acknowledges alarms or changes the Prism configuration.
 | Platform | Archive |
 |---|---|
 | Windows 10/11 x64 | `prism-monitoring-windows-x86_64.tar.gz` |
-| Linux x64 (X11/Wayland) | `prism-monitoring-linux-x86_64.tar.gz` |
+| Linux x64 (X11/Wayland, glibc 2.35+) | `prism-monitoring-linux-x86_64.tar.gz` |
+| Linux arm64 (X11/Wayland, glibc 2.35+) | `prism-monitoring-linux-aarch64.tar.gz` |
 
 The archives are attached to the [Releases](https://github.com/mpsa18/prism-monitoring/releases)
 page. Each archive contains the executable, a `monitoring.toml` template,
@@ -66,7 +67,7 @@ instance layout, Prism integration and update procedure.
 
 ## Requirements
 
-- Windows 10/11 x64 or Linux x64 with X11 or Wayland;
+- Windows 10/11 x64, or Linux x64/arm64 with glibc 2.35+ and X11 or Wayland;
 - an OpenGL-capable GPU driver;
 - a writable `data/` directory next to the configuration;
 - for Prism integration: the Control API enabled in the Prism instance and read
