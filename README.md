@@ -42,9 +42,14 @@ acknowledges alarms or changes the Prism configuration.
 | Linux arm64 (X11/Wayland, glibc 2.35+) | `prism-monitoring-linux-aarch64.tar.gz` |
 
 The archives are attached to the [Releases](https://github.com/mpsa18/prism-monitoring/releases)
-page. Each archive contains the executable, a `monitoring.toml` template,
-`README.md`, `LICENSE`, the documentation and configuration examples. A macOS
-build is planned.
+page. Each archive contains the executable, a `config/monitoring.toml` template,
+`README.md`, `LICENSE`, the documentation and configuration examples. The
+`examples/tour/` and `instances/base/` folders each contain a copy of the
+binary next to their own `config/`. A macOS build is planned.
+
+> GitHub also generates "Source code" archives for every public release.
+> They contain this documentation repository, not the application source;
+> the application source stays private. Use the binary archives above.
 
 Verify a download with the `SHA256SUMS.txt` asset:
 
@@ -55,8 +60,9 @@ sha256sum -c SHA256SUMS.txt
 ## Getting started
 
 1. Extract the archive to a writable folder.
-2. Put `monitoring.toml` next to the executable, or create
-   `config/monitoring.toml` and place the file there.
+2. The archive already contains `config/monitoring.toml` next to the
+   executable; edit it for your source. For a custom layout, keep the config in
+   `config/` or put it next to the binary.
 3. Set the data source in `monitoring.toml` (Prism Control API, OPC UA, MQTT or
    the built-in demo) and adjust the tag list if needed.
 4. Start `prism-monitoring.exe` (Windows) or `prism-monitoring` (Linux).

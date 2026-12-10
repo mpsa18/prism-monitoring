@@ -10,9 +10,11 @@ First public release.
 | Linux x64 (X11/Wayland, glibc 2.35+) | `prism-monitoring-linux-x86_64.tar.gz` |
 | Linux arm64 (X11/Wayland, glibc 2.35+) | `prism-monitoring-linux-aarch64.tar.gz` |
 
-Each archive contains the executable, a `monitoring.toml` template, `LICENSE`,
-`README.md`, the documentation and configuration examples. Linux binaries are
-built on Ubuntu 22.04 and require glibc 2.35+. A macOS build is planned.
+Each archive contains the executable, `config/monitoring.toml`, `LICENSE`,
+`README.md`, the documentation and configuration examples. The runnable tour
+and the instance skeleton each carry a copy of the binary next to their own
+`config/`. Linux binaries are built on Ubuntu 22.04 and require glibc 2.35+.
+A macOS build is planned.
 
 ## Highlights
 
@@ -32,8 +34,7 @@ built on Ubuntu 22.04 and require glibc 2.35+. A macOS build is planned.
 ## Getting started
 
 1. Extract the archive to a writable folder.
-2. Put `monitoring.toml` next to the executable, or create
-   `config/monitoring.toml` and place the file there.
+2. Edit the bundled `config/monitoring.toml` next to the executable.
 3. Configure the data source and start the application.
 
 The utility is read-only towards the SCADA: it never writes tags, acknowledges
@@ -45,7 +46,7 @@ first start.
 ## Checksums
 
 ```text
-3af59eafa56eedadaeecf864adc6b4f2353d8a53e0360f7d2eca537b3f281828 *prism-monitoring-windows-x86_64.tar.gz
-fb207b92e71f332fd32746f9476c83609c5e60a94a1934db17225845531f186f *prism-monitoring-linux-x86_64.tar.gz
-41ab8e43a3fcc92b7bbbe48b3577a8f883164d476c344540a1ab6b9c6bba2e63 *prism-monitoring-linux-aarch64.tar.gz
+367d588b81a043f74f82718eac41ca63d6fa403c3e7d99a90978919e96aea3de *prism-monitoring-windows-x86_64.tar.gz
+688ccf40f4b5e0b5bb0ea412dbc69713a558cacf6f668232c9f9cc175860e101 *prism-monitoring-linux-x86_64.tar.gz
+b496f0c61c3a2dbbeda5e217d2798bebd24a575af5522b6933371c4a6112f6ec *prism-monitoring-linux-aarch64.tar.gz
 ```
